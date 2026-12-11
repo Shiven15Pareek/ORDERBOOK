@@ -10,10 +10,6 @@ int main()
 
     OrderBook orderbook;
 
-    // -------------------------
-    // Add BUY orders
-    // -------------------------
-
     Order o1{
         1,
         Side::BUY,
@@ -42,9 +38,6 @@ int main()
     orderbook.add_order(o2);
     orderbook.add_order(o3);
     orderbook.print_book();
-    // -------------------------
-    // Add SELL orders
-    // -------------------------
 
     Order o4{
         24,
@@ -76,10 +69,6 @@ int main()
 
     cout << "INITIAL ORDERS ADDED\n";
         orderbook.print_book();
-
-    // -------------------------
-    // Incoming SELL
-    // -------------------------
 
     Order o7{
         7,
